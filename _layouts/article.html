@@ -43,5 +43,6 @@ layout: learn
       {% assign nidx = idx | plus: 1 %}{% if nidx < siblings.size %}{% assign next = siblings[nidx] %}<a class="pager-next" href="{{ next.url | relative_url }}"><span class="muted">{{ ui.next }} →</span>{{ next.title }}</a>{% endif %}
     </nav>
     {% endif %}
+    {% include wizard-lk.html %}
   </div>
 </article>
