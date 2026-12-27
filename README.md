@@ -1,6 +1,6 @@
 # tharuka.xyz
 
-Personal site of Tharuka Sarathchandra, plus **Wizard Lab**, a learning hub for software engineering, AI and data series.
+Personal site of Tharuka Sarathchandra, plus **Wizard LK**, a learning hub for software engineering, AI and data series.
 
 Built with Jekyll and served by GitHub Pages; there's no server and no build step to run yourself.
 

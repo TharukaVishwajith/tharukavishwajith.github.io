@@ -30,7 +30,7 @@ social:
 # this repo; change it to "https://learn.tharuka.xyz/" once the subdomain is live
 # (see docs/subdomain-setup.md).
 learn:
-  name: Wizard Lab
+  name: Wizard LK
   tagline: Practical series on software engineering, AI and data, from someone who ships them.
   url: /learn/
 
@@ -79,7 +79,7 @@ defaults:
         path: /images/og/wizard-lab.jpg
         width: 1200
         height: 630
-        alt: Wizard Lab by Tharuka Sarathchandra
+        alt: Wizard LK by Tharuka Sarathchandra
   - scope:
       path: "learn"
     values:
@@ -88,7 +88,7 @@ defaults:
         path: /images/og/wizard-lab.jpg
         width: 1200
         height: 630
-        alt: Wizard Lab by Tharuka Sarathchandra
+        alt: Wizard LK by Tharuka Sarathchandra
 
 exclude:
   - docs/

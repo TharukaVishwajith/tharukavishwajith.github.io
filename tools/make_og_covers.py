@@ -1,4 +1,4 @@
-"""Make 1200x630 link-preview (Open Graph) images from Wizard Lab cover images.
+"""Make 1200x630 link-preview (Open Graph) images from Wizard LK cover images.
 
 WhatsApp, LinkedIn, X and Facebook show a large preview only for wide images,
 and most of our covers are square. This keeps the whole cover visible, centred
