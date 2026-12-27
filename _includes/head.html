@@ -38,6 +38,17 @@
   "sameAs": {{ site.social.links | jsonify }}
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "{{ site.wizardlk.url }}#organization",
+  "name": {{ site.wizardlk.name | jsonify }},
+  "url": {{ site.wizardlk.url | jsonify }},
+  "founder": {"@id": "{{ '/#person' | absolute_url }}"},
+  "sameAs": [{{ site.wizardlk.youtube | jsonify }}, {{ site.wizardlk.facebook | jsonify }}]
+}
+</script>
 {% else %}
 {% seo %}
 {% endif %}

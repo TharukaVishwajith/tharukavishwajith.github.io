@@ -30,9 +30,23 @@ social:
 # this repo; change it to "https://learn.tharuka.xyz/" once the subdomain is live
 # (see docs/subdomain-setup.md).
 learn:
-  name: Wizard Lab
+  name: Wizard LK
   tagline: Practical series on software engineering, AI and data, from someone who ships them.
   url: /learn/
+
+# The Wizard LK community site. The home page, the learning hub and /wizardlk/ link to it.
+# Each page links to the version in its own language.
+wizardlk:
+  name: Wizard LK Community
+  url: https://wizardlk.com/
+  youtube: https://www.youtube.com/wizardlk
+  facebook: https://www.facebook.com/live.wizardlk
+  si:
+    home: https://wizardlk.com/
+    guide: https://wizardlk.com/learn-ai
+  en:
+    home: https://wizardlk.com/en
+    guide: https://wizardlk.com/en/learn-ai
 
 # Optional: a GA4 measurement ID such as "G-XXXXXXXXXX". Leave empty to disable analytics.
 google_analytics: ""
@@ -79,7 +93,7 @@ defaults:
         path: /images/og/wizard-lab.jpg
         width: 1200
         height: 630
-        alt: Wizard Lab by Tharuka Sarathchandra
+        alt: Wizard LK by Tharuka Sarathchandra
   - scope:
       path: "learn"
     values:
@@ -88,7 +102,7 @@ defaults:
         path: /images/og/wizard-lab.jpg
         width: 1200
         height: 630
-        alt: Wizard Lab by Tharuka Sarathchandra
+        alt: Wizard LK by Tharuka Sarathchandra
 
 exclude:
   - docs/

@@ -1,0 +1,10 @@
+{%- assign community = site.wizardlk[language] -%}
+<aside class="wizard-lk" aria-label="{{ site.wizardlk.name }}">
+  <h2>{{ ui.community_title }}</h2>
+  <p>{{ ui.community_text }}</p>
+  <div class="wizard-lk-links">
+    <a class="btn btn-primary" href="{{ community.guide }}">{{ ui.community_guide }}</a>
+    <a class="btn" href="{{ community.home }}">{{ ui.community_visit }}</a>
+    <a class="btn" href="{{ site.wizardlk.youtube }}">{{ ui.community_youtube }}</a>
+  </div>
+</aside>

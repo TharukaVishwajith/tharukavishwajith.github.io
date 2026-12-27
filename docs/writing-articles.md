@@ -1,4 +1,4 @@
-# Writing articles for Wizard Lab
+# Writing articles for Wizard LK
 
 Articles are plain Markdown files in `_articles/`. GitHub Pages builds them automatically when you push to `master`; there is no server and nothing to deploy.
 
@@ -68,7 +68,7 @@ When a link is shared (WhatsApp, LinkedIn, X, Facebook), the preview uses the ar
 python3 tools/make_og_covers.py images/learn/what-is-an-llm.jpg   # writes images/og/what-is-an-llm.jpg
 ```
 
-Without an `image`, the article falls back to the Wizard Lab preview. After publishing, you can check a link with [opengraph.xyz](https://www.opengraph.xyz/) or LinkedIn's [Post Inspector](https://www.linkedin.com/post-inspector/). WhatsApp caches previews, so an old preview can stick for a while.
+Without an `image`, the article falls back to the Wizard LK preview. After publishing, you can check a link with [opengraph.xyz](https://www.opengraph.xyz/) or LinkedIn's [Post Inspector](https://www.linkedin.com/post-inspector/). WhatsApp caches previews, so an old preview can stick for a while.
 
 ## Add a new series
 

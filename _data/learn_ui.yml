@@ -41,6 +41,11 @@ en:
   link_copied: Link copied!
   copy_help: Select and copy the link below.
   article_link: Article link
+  community_title: New to AI? Start with the Wizard LK Community
+  community_text: These articles go deep, for engineers. The Wizard LK Community is for everyone, with AI explained in simple Sinhala and English.
+  community_guide: How to start learning AI
+  community_visit: Visit wizardlk.com
+  community_youtube: Watch on YouTube
 si:
   home: /learn/
   articles_url: /learn/articles/
@@ -84,3 +89,8 @@ si:
   link_copied: සබැඳිය පිටපත් කළා!
   copy_help: පහත සබැඳිය තෝරා පිටපත් කරන්න.
   article_link: ලිපියේ සබැඳිය
+  community_title: AI වලට අලුත්ද? Wizard LK Community එකෙන් පටන් ගමු
+  community_text: මේ ලිපි ඉංජිනේරුවන්ට ගැඹුරින් ලියූ ඒවා. Wizard LK Community කියන්නේ හැමෝටම සරල සිංහලෙන් AI ඉගෙන ගන්න පුළුවන් තැන.
+  community_guide: AI ඉගෙනීම පටන් ගන්න
+  community_visit: wizardlk.com බලන්න
+  community_youtube: YouTube වීඩියෝ බලන්න

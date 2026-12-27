@@ -137,6 +137,10 @@ main { overflow-x: clip; }
 .community-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .community-grid h3 { font-size: 1.1rem; margin-bottom: 2px; }
 .community-grid .muted { font-size: 0.88rem; }
+.community-featured { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; border-color: var(--text); box-shadow: 5px 5px 0 var(--brand); }
+.community-featured > div:first-child { flex: 1 1 420px; }
+.community-featured p:last-child { margin-bottom: 0; }
+.community-links { display: flex; flex-wrap: wrap; gap: 10px; }
 .videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
 .video { position: relative; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); color: #fff; }
 .video img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.3s ease; }

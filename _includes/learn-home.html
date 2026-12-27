@@ -14,7 +14,7 @@
       </div>
     </div>
     <div class="terminal" aria-hidden="true">
-      <div class="terminal-bar"><span></span><span></span><span></span><em>~/wizard-lab</em></div>
+      <div class="terminal-bar"><span></span><span></span><span></span><em>~/wizard-lk</em></div>
       <pre><span class="t-prompt">$</span> wizard learn --list
 <span class="t-muted">Loading series…</span>
 {% for s in site.data.series %}{% assign count = articles | where: 'series', s.id | size %}<span class="t-ok">✓</span> {{ s.short | append: '                    ' | slice: 0, 22 }}<span class="t-muted">{% if count > 0 %}{{ count }} {{ ui.parts }}{% else %}{{ ui.soon }}{% endif %}</span>
@@ -50,3 +50,5 @@
     {% for a in latest limit: 6 %}{% include article-card.html article=a %}{% endfor %}
   </div>
 </section>
+
+<section class="container block">{% include wizard-lk.html %}</section>

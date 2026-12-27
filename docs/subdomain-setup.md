@@ -25,7 +25,7 @@ A GitHub Pages site gets exactly one custom domain per repository. This reposito
    Point it at `tharukavishwajith.github.io` (your user Pages host), **not** at the repository name. Do not touch the existing apex (`@`) records for `tharuka.xyz`.
 6. **Wait and enable HTTPS.** DNS usually propagates in minutes, sometimes up to 24 hours. Once GitHub's DNS check passes, tick "Enforce HTTPS" on the Pages settings page (the certificate can take up to an hour to issue).
    Check from a terminal: `dig learn.tharuka.xyz +short` should print `tharukavishwajith.github.io.` followed by GitHub IPs.
-7. **Point the main site at it.** In this repo's `_config.yml`, set `learn.url: "https://learn.tharuka.xyz/"`. Every "Wizard Lab" link on tharuka.xyz updates.
+7. **Point the main site at it.** In this repo's `_config.yml`, set `learn.url: "https://learn.tharuka.xyz/"`. Every "Wizard LK" link on tharuka.xyz updates.
 8. **Keep old links working.** Replace this repo's `learn/index.html` with a small redirect page (`<meta http-equiv="refresh" content="0; url=https://learn.tharuka.xyz/">`), then delete the hub files from this repo.
 
 ## Recommended: verify the domain with GitHub
